@@ -3,7 +3,7 @@
 This package by wraps the algorithm described in [Judging Freehand Circle Drawing Competitions](http://staff.math.su.se/hoehle/blog/2018/07/31/circle.html). A Shiny App is provided to easily score pictures of freehand circles taking, e.g., with mobile cameras.
 
 ***
-[[images/screenshot.png]]
+[[images/screenshot2.png]]
 ***
 
 # Using the Shiny App
