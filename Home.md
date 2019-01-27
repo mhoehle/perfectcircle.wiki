@@ -2,7 +2,12 @@
 
 This package by wraps the algorithm described in [Judging Freehand Circle Drawing Competitions](http://staff.math.su.se/hoehle/blog/2018/07/31/circle.html). A Shiny App is provided to easily score pictures of freehand circles taking, e.g., with mobile cameras.
 
+***
+[[images/screenshot.png]]
+***
+
 # Using the Shiny App
+
 ## Image:
 Simply select a rectified .png or .jpg image of your circle using the file selector in the shiny app. Your image should be rectified - that means parallel lines should appear as parallel lines and 90 degree angles should really be visible as 90 degree angles in the image. Such a picture can for example be obtained by placing the camera on a pod a few meters away from the center of your drawing canvas and ensure a constant lighting without reflections. Best results are obtained if there is a large contrast between circle and background (e.g. white chalk on a clean blackboard). The more pixels the uploaded contains the longer the computations take. It can thus be a good idea to use only medium-resolution images, either by downscaling the original images or by taking the photos with a medium resolution in the first place.
 
