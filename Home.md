@@ -1,6 +1,6 @@
 # Welcome to the perfectcircle wiki!
 
-This package by wraps the algorithm described in [Judging Freehand Circle Drawing Competitions](http://staff.math.su.se/hoehle/blog/2018/07/31/circle.html). A Shiny App is provided to easily score pictures of freehand circles taking, e.g., with mobile cameras.
+This package by wraps the algorithm described in [Judging Freehand Circle Drawing Competitions](http://staff.math.su.se/hoehle/blog/2018/07/31/circle.html). A Shiny App is provided to easily score pictures of freehand circles taking, e.g., with mobile cameras - an overview as well as two video tutorials about the app are covered in this [blog post](http://staff.math.su.se/hoehle/blog/2019/02/15/shinycircle.html).
 
 ***
 [[images/screenshot2.png]]
